@@ -28,6 +28,19 @@ window.SITE = {
         { src: "media/sets/01/02.jpg", w: 1620, h: 1080, alt: "Profile portrait in violet and blue light, breathing out smoke" },
         { src: "media/sets/01/03.jpg", w: 1620, h: 1080, alt: "Two-person portrait in deep red light, one on the phone, one with a lighter" }
       ]
+    },
+    {
+      id: "02",
+      title: "Flucci",
+      frames: [
+        { src: "media/sets/02/01.jpg", w: 1620, h: 1080, alt: "Portrait in cyan light against a deep blue wall, arms thrown up, laughing" },
+        { src: "media/sets/02/02.jpg", w: 1293, h: 1620, alt: "Close profile lying on green fabric, lit green with warm skin tones, looking up" },
+        { src: "media/sets/02/03.jpg", w: 1620, h: 1080, alt: "Close portrait in blue light with a magenta wall behind, hand on the cap brim" },
+        { src: "media/sets/02/04.jpg", w: 1620, h: 1080, alt: "Portrait in a teal and red hallway, both hands covering the face" },
+        { src: "media/sets/02/05.jpg", w: 1620, h: 1080, alt: "Portrait in cyan light, eyes closed, tipping a cap against a blue wall" },
+        { src: "media/sets/02/06.jpg", w: 1620, h: 1080, alt: "Portrait in cyan light with half the frame in black, hand across the chest" },
+        { src: "media/sets/02/07.jpg", w: 1620, h: 1080, alt: "Low-angle portrait in deep blue and violet light, grinning with hands to the mouth" }
+      ]
     }
   ],
 
