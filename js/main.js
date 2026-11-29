@@ -188,11 +188,28 @@
       b.type = "button";
       b.setAttribute("data-af", "");
       b.setAttribute("aria-label", "Play " + (f.title || "film"));
-      b.style.backgroundImage = "url(https://i.ytimg.com/vi/" + f.id + "/maxresdefault.jpg), url(https://i.ytimg.com/vi/" + f.id + "/hqdefault.jpg)";
+      b.style.backgroundImage = f.src
+        ? (f.poster ? "url(" + f.poster + ")" : "none")
+        : "url(https://i.ytimg.com/vi/" + f.id + "/maxresdefault.jpg), url(https://i.ytimg.com/vi/" + f.id + "/hqdefault.jpg)";
       var go = el("span", "film-go"); go.appendChild(el("b", null, "Play"));
       b.appendChild(go);
       if (f.title) b.appendChild(el("span", "film-title", f.title));
       b.addEventListener("click", function () {
+        if (f.src) {                                   // a film hosted on the site: plays in place, with sound and controls
+          var v = document.createElement("video");
+          v.controls = true; v.playsInline = true; v.preload = "auto";
+          v.setAttribute("playsinline", "");
+          if (f.poster) v.poster = f.poster;
+          v.setAttribute("aria-label", f.title || "Film");
+          v.src = f.src;
+          // the player replaces the button, so its own controls are not nested inside one
+          var box = el("div", "film in");
+          box.appendChild(v);
+          b.parentNode.replaceChild(box, b);
+          var p = v.play();
+          if (p && p.catch) p.catch(function () {});
+          return;
+        }
         var fr = document.createElement("iframe");
         fr.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(f.id) + "?autoplay=1&rel=0&modestbranding=1";
         fr.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";

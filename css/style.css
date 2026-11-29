@@ -177,7 +177,7 @@ html.intro-on { overflow: hidden; }
 /* films */
 .films { display: grid; gap: clamp(18px, 3vw, 40px); }
 .film { position: relative; aspect-ratio: 16 / 9; background: #000 center / cover no-repeat; display: block; width: 100%; overflow: hidden; }
-.film iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.film iframe, .film video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
 .film-go { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(#0000, #000b); transition: background .3s; }
 .film:hover .film-go { background: linear-gradient(#0003, #000d); }
 .film-go b { display: grid; place-items: center; width: clamp(64px, 9vw, 104px); aspect-ratio: 1; border: 2px solid #fff; font: 700 12px/1 var(--f-wide); letter-spacing: .1em; transition: background .25s, border-color .25s; }

@@ -44,7 +44,9 @@ window.SITE = {
     }
   ],
 
+  // a film is either a YouTube id, or a file kept on the site: { src, poster, title }
   films: [
+    { src: "media/film/session.mp4", poster: "media/film/session.jpg", title: "malwittabeen x richfrmdamobb" },
     { id: "WHznrMrNoJs", title: "BEENIE - In My Bag" }
   ],
 
