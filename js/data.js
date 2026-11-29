@@ -47,7 +47,8 @@ window.SITE = {
   // a film is either a YouTube id, or a file kept on the site: { src, poster, title }
   films: [
     { src: "media/film/session.mp4", poster: "media/film/session.jpg", title: "malwittabeen x richfrmdamobb" },
-    { id: "WHznrMrNoJs", title: "BEENIE - In My Bag" }
+    { id: "WHznrMrNoJs", title: "BEENIE - In My Bag" },
+    { src: "media/film/disjoined_sky.mp4", poster: "media/film/disjoined_sky.jpg", title: "Disjoined sky (look test)", note: "Edit and effects test on stock footage by Ron Lach / Pexels" }
   ],
 
   // drag-to-swipe pairs: the room it was shot in -> the finished photo
@@ -60,6 +61,7 @@ window.SITE = {
 
   bts: [
     { type: "video", src: "media/bts/clip.mp4", poster: "media/bts/clip.jpg", w: 720, h: 1280, alt: "Behind the scenes clip from the shoot" },
+    { type: "video", src: "media/bts/how_it_was_made.mp4", poster: "media/bts/how_it_was_made.jpg", w: 1080, h: 1920, alt: "How the disjoined sky look test was made in After Effects, step by step (stock clip: Ron Lach / Pexels)" },
     { src: "media/bts/01.jpg", w: 1512, h: 2016, alt: "Camera with an external monitor showing the viewfinder display" },
     { src: "media/bts/02.jpg", w: 1290, h: 2086, alt: "Softbox and camera on a stand in a hazy room" }
   ],

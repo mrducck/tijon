@@ -193,7 +193,11 @@
         : "url(https://i.ytimg.com/vi/" + f.id + "/maxresdefault.jpg), url(https://i.ytimg.com/vi/" + f.id + "/hqdefault.jpg)";
       var go = el("span", "film-go"); go.appendChild(el("b", null, "Play"));
       b.appendChild(go);
-      if (f.title) b.appendChild(el("span", "film-title", f.title));
+      if (f.title) {
+        var cap = el("span", "film-title", f.title);
+        if (f.note) cap.appendChild(el("small", "film-note", f.note));   // credit line, e.g. footage that is not the artist's own
+        b.appendChild(cap);
+      }
       b.addEventListener("click", function () {
         if (f.src) {                                   // a film hosted on the site: plays in place, with sound and controls
           var v = document.createElement("video");
